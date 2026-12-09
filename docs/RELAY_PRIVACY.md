@@ -1,6 +1,6 @@
 # What the relay can and can't see
 
-The relay is a Cloudflare Worker run by SOCAL RECEPTIONIST LLC. It connects your
+The relay is a Cloudflare Worker run by CTF Designs, LLC. It connects your
 devices to your Josi server when they aren't on the same network. This page says
 exactly what that means, including the limits.
 

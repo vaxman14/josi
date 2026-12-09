@@ -63,7 +63,7 @@ export async function currentLicence(
         payload: null,
         detail:
           'This build carries no publisher verification key, so it cannot check a licence. '
-          + 'Install the supported build published by SOCAL RECEPTIONIST LLC.',
+          + 'Install the supported build published by CTF Designs, LLC.',
         activatedAt: null,
       };
     }

@@ -76,7 +76,7 @@ namespace Josi.Native {
         if (!telemetry["lastPayload"].IsNull) t.Add(new Disclosure("Exactly what was last sent", () => Ui.Copyable(telemetry["lastPayload"].Json, 12.5, null, true)));
         Ui.Add(page, Ui.CardBox("Anonymous usage counts", t.ToArray()), 0);
       }
-      Ui.Add(page, Ui.CardBox("Name and identity", Ui.Caption("Josi CE is created and published by SOCAL RECEPTIONIST LLC. The code is licensed under the AGPL; you may modify and redistribute it. The Josi name and marks are separate from that licence: a modified version should carry your own identity. The full policy is in TRADEMARK.md.")), 0);
+      Ui.Add(page, Ui.CardBox("Name and identity", Ui.Caption("Josi CE is created and published by CTF Designs, LLC. The code is licensed under the AGPL; you may modify and redistribute it. The Josi name and marks are separate from that licence: a modified version should carry your own identity. The full policy is in TRADEMARK.md.")), 0);
       Ui.Add(page, Note(), 0);
       return page;
     }

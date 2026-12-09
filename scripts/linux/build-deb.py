@@ -20,7 +20,7 @@ def main() -> None:
     control.joinpath('control').write_text(
         f"Package: {PACKAGE}\n"
         f"Version: {debian_version()}\nArchitecture: {DEBIAN_ARCH[processor]}\n"
-        "Maintainer: SOCAL RECEPTIONIST LLC <vaxman14@users.noreply.github.com>\n"
+        "Maintainer: CTF Designs, LLC <vaxman14@users.noreply.github.com>\n"
         "Depends: python3 (>= 3.10), systemd, rsync, acl, iproute2, libstdc++6, ca-certificates\n"
         "Conflicts: josi-ce-server-setup\nReplaces: josi-ce-server-setup\n"
         "Section: admin\nPriority: optional\n"

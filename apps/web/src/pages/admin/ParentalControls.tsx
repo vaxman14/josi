@@ -190,7 +190,7 @@ export function AdminParentalControls() {
                 placeholder="Paste the licence key you were sent"
               />
               <p className="text-xs text-muted-foreground">
-                This is the key SOCAL RECEPTIONIST LLC sent you. It is checked against the
+                This is the key CTF Designs, LLC sent you. It is checked against the
                 publisher's signature before it is stored, so a key that is not genuine is never
                 accepted.
               </p>

@@ -54,7 +54,7 @@ ARG JOSI_EDITION=ce
 ARG JOSI_BUILD_ID=source
 ARG JOSI_RELEASE_KEY=none
 # The publisher's paid-feature licence verifier. This is a PUBLIC Ed25519 key,
-# never the signing key. Official SOCAL RECEPTIONIST LLC releases pass it at
+# never the signing key. Official CTF Designs, LLC releases pass it at
 # build time; source builds default to `none` and therefore fail closed.
 ARG JOSI_LICENCE_KEY=none
 RUN node scripts/stamp-edition.mjs \

@@ -3,7 +3,7 @@
 **Effective date: 14 September 2026**
 
 These Terms govern use of the official Josi CE software and publisher-supplied
-paid modules distributed by SOCAL RECEPTIONIST LLC ("we", "us"). The GNU AGPL
+paid modules distributed by CTF Designs, LLC ("we", "us"). The GNU AGPL
 v3 governs copying, modification and distribution of the open-source code. If
 you do not agree to these Terms, do not use the official application or paid
 modules.
@@ -80,14 +80,14 @@ invalid or wrong-installation key may make the module inert.
 The official source code is licensed under GNU AGPL v3. The Josi name, marks and
 official product identity are governed separately by `TRADEMARK.md`; notices and
 third-party attributions remain applicable. Modified builds must not imply that
-SOCAL RECEPTIONIST LLC created, approved or supports them.
+CTF Designs, LLC created, approved or supports them.
 
 ## No warranties; limitation
 
 TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SOFTWARE, SERVICES, DOCUMENTATION
 AND PAID MODULES ARE PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTIES
 OF ACCURACY, RELIABILITY, FITNESS, NON-INFRINGEMENT, SECURITY OR AVAILABILITY.
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, SOCAL RECEPTIONIST LLC WILL NOT BE LIABLE
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, CTF Designs, LLC WILL NOT BE LIABLE
 FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES,
 OR LOSS OF DATA, PROFITS, REVENUE, GOODWILL OR USE, ARISING FROM JOSI. Nothing in
 these Terms excludes liability that applicable law does not permit excluding.

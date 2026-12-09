@@ -101,7 +101,7 @@ export function verifyLicence(token: string, opts: VerifyOptions = {}): LicenceS
       payload: null,
       detail:
         'This build carries no publisher verification key, so it cannot check a licence. '
-        + 'Install the supported build published by SOCAL RECEPTIONIST LLC.',
+        + 'Install the supported build published by CTF Designs, LLC.',
     };
   }
 
@@ -133,7 +133,7 @@ export function verifyLicence(token: string, opts: VerifyOptions = {}): LicenceS
     return {
       state: 'invalid',
       payload: null,
-      detail: 'That licence key was not issued by SOCAL RECEPTIONIST LLC, or has been altered.',
+      detail: 'That licence key was not issued by CTF Designs, LLC, or has been altered.',
     };
   }
 
@@ -179,7 +179,7 @@ export function licenceCovers(status: LicenceStatus, feature: LicensedFeature): 
  * explanation — "this build is unsupported" with nothing after it — is the
  * thing this replaces, so the route is precise enough to follow. */
 export const SUPPORTED_BUILD_ROUTE = {
-  publisher: 'SOCAL RECEPTIONIST LLC',
+  publisher: 'CTF Designs, LLC',
   image: 'ghcr.io/vaxman14/josi-ce:latest',
   docs: 'https://github.com/vaxman14/josi-ce-public/blob/main/docs/INSTALLATION.md',
   steps: [

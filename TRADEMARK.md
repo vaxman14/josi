@@ -31,7 +31,7 @@ from.** That is the whole of it.
 
 ## Who owns what
 
-**SOCAL RECEPTIONIST LLC** is the creator and publisher of Josi and Josi CE, and
+**CTF Designs, LLC** is the creator and publisher of Josi and Josi CE, and
 claims rights in:
 
 - the name **Josi**
@@ -72,7 +72,7 @@ If you distribute a modified Josi CE, the concern is confusion: a user should be
 able to tell whether they are running our software or yours. So:
 
 - **Do not present a modified version as the official Josi product**, or as
-  endorsed, supported, certified or approved by SOCAL RECEPTIONIST LLC.
+  endorsed, supported, certified or approved by CTF Designs, LLC.
 - **Do not use "Josi" as, or as part of, the name** of your fork, product,
   company, domain or app-store listing. "Josi Pro", "Josi Plus", "getjosi.com"
   and similar all say the product is ours.
@@ -108,4 +108,4 @@ of them.
 
 ## Reporting misuse
 
-Suspected misuse of the Josi name or marks: contact SOCAL RECEPTIONIST LLC.
+Suspected misuse of the Josi name or marks: contact CTF Designs, LLC.

@@ -344,7 +344,7 @@ namespace Josi.Native {
       if (view["canActivate"].Flag && (!licensed || replacing)) {
         Ui.Detach(token);
         items.Add(Ui.Field("Licence key", token));
-        items.Add(Ui.Caption("This is the key SOCAL RECEPTIONIST LLC sent you. It is checked against the publisher's signature before it is stored, so a key that is not genuine is never accepted."));
+        items.Add(Ui.Caption("This is the key CTF Designs, LLC sent you. It is checked against the publisher's signature before it is stored, so a key that is not genuine is never accepted."));
         items.Add(Ui.Wrap(Ui.Pill(licensed ? "Replace Licence" : "Activate Licence", () => {
             var key = token.Text.Trim(); if (key.Length == 0) { model.Error = "Paste the licence key first."; model.Notify(); return; }
             Perform(async (api, stamp) => { await api.Request("/admin/licence", "PUT", Wires.O("token", key)); token.Text = ""; replacing = false; note = "Licence saved."; });

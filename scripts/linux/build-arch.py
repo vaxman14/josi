@@ -26,7 +26,7 @@ def main() -> None:
         f"pkgver = {pkgver}-1\n"
         "pkgdesc = Josi server, headless, run by systemd as josi.service\n"
         "url = https://github.com/vaxman14/josi-ce\n"
-        f"builddate = {SOURCE_DATE_EPOCH}\npackager = SOCAL RECEPTIONIST LLC\n"
+        f"builddate = {SOURCE_DATE_EPOCH}\npackager = CTF Designs, LLC\n"
         f"size = {size}\narch = {processor}\nlicense = AGPL-3.0-or-later\n"
         "conflict = josi-ce-server-setup\nreplaces = josi-ce-server-setup\n"
         + ''.join(f'depend = {name}\n' for name in DEPENDS)

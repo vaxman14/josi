@@ -39,7 +39,7 @@ installed; the code moved unchanged except JSON (now System.Text.Json).
   muted `#9DABBE`. Dark Windows 11 title bar in the same navy.
 - Logo: the approved white-J-on-navy master (`josi-mark.png`, `icon-512.png`), also used
   for the `.exe` icon. Product line "Your assistant, on your own server." Publisher
-  SOCAL RECEPTIONIST LLC.
+  CTF Designs, LLC.
 - Pill buttons, rounded cards, rounded composer, status badges, segmented filters and the
   animated J "thinking" indicator (still when Windows animations are turned off).
 - Keyboard: Enter sends, Shift+Enter new line, Ctrl+Enter also sends (Windows equivalent

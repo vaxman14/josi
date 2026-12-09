@@ -164,7 +164,7 @@ export function Login() {
   return (
     <AuthStage success={success} footer={<>
       <p className="mt-5 max-w-[380px] text-center text-xs text-text-muted">
-        Josi CE 0.1 — Community Preview. Created and published by SOCAL RECEPTIONIST LLC.
+        Josi CE 0.1 — Community Preview. Created and published by CTF Designs, LLC.
         By using this installation, you agree to its Terms and acknowledge its Privacy and Cookie Notices.
       </p>
       <LegalLinks className="mt-2 flex flex-wrap justify-center gap-x-3 gap-y-2 text-xs text-primary [&_a]:underline" />

@@ -1,6 +1,6 @@
 # CE desktop source
 
-Maintained in the CE workspace beginning with the unified build. Created and published by SOCAL RECEPTIONIST LLC under this repository's AGPL-3.0-or-later license.
+Maintained in the CE workspace beginning with the unified build. Created and published by CTF Designs, LLC under this repository's AGPL-3.0-or-later license.
 
 The `direct-preload.cjs` and `local-workspace.cjs` modules originate in the verified desktop 0.6.5 corresponding source, with filenames adapted for this workspace. The upstream byte hashes and retained archive identity are recorded in [the source lock](../../docs/unified/desktop-source.lock.json). The folder broker additionally rechecks revocation and path identity after native approval and rejects linked recovery directories. The previous main process, hosted-product authentication/configuration, and other backend transports are not imported. The connection policy is rebuilt around the CE path with exact private-host checks and main-frame/origin binding.
 

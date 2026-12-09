@@ -2,7 +2,7 @@
   "name": "josi-ce",
   "private": true,
   "version": "0.1.0",
-  "description": "Josi CE — self-hosted Community Edition. Created and published by SOCAL RECEPTIONIST LLC.",
+  "description": "Josi CE — self-hosted Community Edition. Created and published by CTF Designs, LLC.",
   "license": "AGPL-3.0-or-later",
   "workspaces": [
     "packages/*",

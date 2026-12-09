@@ -32,7 +32,7 @@ if [ -e "$out/Contents/Resources/runtime" ]; then /bin/rm -rf "$out/Contents/Res
 <key>LSMinimumSystemVersion</key><string>14.0</string>
 <key>NSHighResolutionCapable</key><true/>
 <key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
-<key>NSHumanReadableCopyright</key><string>Copyright SOCAL RECEPTIONIST LLC. AGPL-3.0-or-later. See bundled licenses and sources.</string>
+<key>NSHumanReadableCopyright</key><string>Copyright CTF Designs, LLC. AGPL-3.0-or-later. See bundled licenses and sources.</string>
 </dict></plist>
 PLIST
 /usr/bin/plutil -lint "$out/Contents/Info.plist"

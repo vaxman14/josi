@@ -31,7 +31,7 @@ item says what I did in the meantime.
    sidebar; the wordmark image is not shown.
 
 6. **Version and naming.** OK to call this build `0.7.0-windows.1`, file publisher
-   "SOCAL RECEPTIONIST LLC", product "Josi"?
+   "CTF Designs, LLC", product "Josi"?
 
 ## Desktop control and Chrome (the big next phase)
 
@@ -58,8 +58,7 @@ item says what I did in the meantime.
     (`JosiWindows.iss`) so one installer gives server + app, plus a "remote only" option
     that installs just the app?
 
-12. **Code signing.** Is there a Windows code-signing certificate for SOCAL RECEPTIONIST
-    LLC (OV/EV, or Azure Trusted Signing)? Unsigned apps trigger SmartScreen warnings.
+12. **Code signing.** Is there a Windows code-signing certificate for CTF Designs, LLC (OV/EV, or Azure Trusted Signing)? Unsigned apps trigger SmartScreen warnings.
 
 13. **Update / Repair.** "Update or Repair Server…" currently asks you to choose the
     Josi CE installer `.exe`. Is there an update feed URL, or should Repair call the
@@ -99,7 +98,7 @@ item says what I did in the meantime.
 | 3 | Yes — clone josi-ce at af8b181, restore snapshot, new branch. |
 | 4 | Not answered — default: Windows 10 22H2 and Windows 11. |
 | 5 | Dot (plain dot on the i, as in the current master). |
-| 6 | Yes — `0.7.0-windows.1`, SOCAL RECEPTIONIST LLC, Josi. |
+| 6 | Yes — `0.7.0-windows.1`, CTF Designs, LLC, Josi. |
 | 7 | Yes — start desktop + Chrome phase. |
 | 8 | Load the extension unpacked for testing. |
 | 9 | Yes — Windows Hello (TPM-backed) is the protected approval boundary. |

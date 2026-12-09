@@ -20,9 +20,9 @@
     <StartupObject>Josi.Native.Program</StartupObject>
     <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
     <Product>Josi</Product>
-    <Company>SOCAL RECEPTIONIST LLC</Company>
+    <Company>CTF Designs, LLC</Company>
     <Description>Your assistant, on your own server.</Description>
-    <Copyright>Copyright © 2026 SOCAL RECEPTIONIST LLC. AGPL-3.0-or-later.</Copyright>
+    <Copyright>Copyright © 2026 CTF Designs, LLC. AGPL-3.0-or-later.</Copyright>
     <Version>0.7.0</Version>
     <InformationalVersion>0.7.0-windows.1</InformationalVersion>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>

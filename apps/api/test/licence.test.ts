@@ -52,7 +52,7 @@ function issue(
 
 function licenceFor(over: Record<string, unknown> = {}): Record<string, unknown> {
   return {
-    subject: 'Roman at SOCAL RECEPTIONIST LLC',
+    subject: 'Roman at CTF Designs, LLC',
     installationId: null,
     features: ['parental_controls'],
     issuedAt: '2026-01-01T00:00:00.000Z',
@@ -147,11 +147,11 @@ describe('a supported build offers a way in', () => {
     });
     expect(res.status, JSON.stringify(res.body)).toBe(200);
     expect(res.body.state).toBe('active');
-    expect(res.body.licence.subject).toContain('SOCAL RECEPTIONIST');
+    expect(res.body.licence.subject).toContain('CTF Designs');
     expect(res.body.licence.features).toEqual(['parental_controls']);
     expect(res.body.licence.expiresAt).toBeNull();
     expect(await entitlementStatus(db, 'parental_controls')).toMatchObject({
-      state: 'active', entitled: true, issuedTo: 'Roman at SOCAL RECEPTIONIST LLC',
+      state: 'active', entitled: true, issuedTo: 'Roman at CTF Designs, LLC',
     });
   });
 
@@ -168,7 +168,7 @@ describe('a supported build offers a way in', () => {
       method: 'PUT', body: { token: issue(licenceFor(), impostor.privateKey) },
     });
     expect(res.status).toBe(400);
-    expect(res.body.error).toMatch(/not issued by SOCAL RECEPTIONIST/i);
+    expect(res.body.error).toMatch(/not issued by CTF Designs/i);
     // Keeping a rejected licence "so they can retry" would leave the
     // installation showing one it never accepted.
     expect(await db.query(`select * from licence`)).toHaveLength(0);
@@ -221,7 +221,7 @@ describe('expiry and binding', () => {
     expect(res.body.state).toBe('expired');
     // Still shown with its details: an expired licence is renewable and the
     // operator has to see which one to renew.
-    expect(res.body.licence.subject).toContain('SOCAL RECEPTIONIST');
+    expect(res.body.licence.subject).toContain('CTF Designs');
   });
 
   it('refuses a licence issued to a different installation', async () => {
@@ -318,7 +318,7 @@ describe('a build that cannot verify says how to get one that can', () => {
 
     // The precise route, not "this build is unsupported" and nothing else.
     const route = res.body.supportedBuild;
-    expect(route.publisher).toBe('SOCAL RECEPTIONIST LLC');
+    expect(route.publisher).toBe('CTF Designs, LLC');
     expect(route.image).toBe('ghcr.io/vaxman14/josi-ce:latest');
     expect(route.docs).toBe('https://github.com/vaxman14/josi-ce-public/blob/main/docs/INSTALLATION.md');
     expect(route.steps.length).toBeGreaterThanOrEqual(3);

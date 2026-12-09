@@ -180,7 +180,7 @@ def build(args):
         'JosiNativeClientProtocol': 1, 'JosiProtectedHostProtocol': 1,
         'JosiProtectedKeyProvisioned': bool(profile),
         'NSSystemAdministrationUsageDescription': 'Josi manages its local server when you request installation, updates or service changes.',
-        'NSHumanReadableCopyright': 'Copyright SOCAL RECEPTIONIST LLC. AGPL-3.0-or-later; bundled notices apply.',
+        'NSHumanReadableCopyright': 'Copyright CTF Designs, LLC. AGPL-3.0-or-later; bundled notices apply.',
     }
     (app / 'Contents/Info.plist').write_bytes(plistlib.dumps(info))
     for name in ('LICENSE', 'NOTICE'):

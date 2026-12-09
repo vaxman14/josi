@@ -113,7 +113,7 @@ export function AdminWorkspace() {
       <Card>
         <CardTitle>Name and identity</CardTitle>
         <p className="text-sm text-muted-foreground">
-          Josi CE is created and published by SOCAL RECEPTIONIST LLC. The code is licensed under the
+          Josi CE is created and published by CTF Designs, LLC. The code is licensed under the
           AGPL — you may modify and redistribute it, including its branding assets.
         </p>
         <p className="mt-2 text-sm text-muted-foreground">

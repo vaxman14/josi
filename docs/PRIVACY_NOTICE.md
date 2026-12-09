@@ -3,7 +3,7 @@
 **Effective date: 14 September 2026**
 
 Josi CE is self-hosted. The person or organization operating an installation is
-normally the controller of data in that installation. SOCAL RECEPTIONIST LLC
+normally the controller of data in that installation. CTF Designs, LLC
 does not receive installation data merely because the software is running.
 
 ## Data Josi can process
@@ -45,7 +45,7 @@ Voice Box is intended to run locally. Legal disclosures may occur when required
 by law or needed to protect rights, safety or security. A business transfer may
 include data subject to applicable notice and law.
 
-SOCAL RECEPTIONIST LLC does not sell installation data, use it for advertising,
+CTF Designs, LLC does not sell installation data, use it for advertising,
 or use private user content to train generalized AI models. Third-party
 providers process data under their own terms and privacy notices.
 

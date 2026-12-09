@@ -1,6 +1,6 @@
 # Josi Browser Control: privacy policy
 
-**Effective date: 9 November 2026.** Publisher: SOCAL RECEPTIONIST LLC.
+**Effective date: 9 November 2026.** Publisher: CTF Designs, LLC.
 Published at https://heyjosi.com/browser-extension/privacy (the same text).
 
 Josi Browser Control is a browser extension that lets Josi, the assistant app

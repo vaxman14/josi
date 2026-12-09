@@ -90,7 +90,7 @@ export function readLicense(token: string, publicKeyBase64: string | null): Lice
       ok: false,
       reason: 'no_publisher_key',
       message: 'This build carries no publisher key, so it cannot check a licence. '
-        + 'Paid modules are available on builds published by SOCAL RECEPTIONIST LLC.',
+        + 'Paid modules are available on builds published by CTF Designs, LLC.',
     };
   }
   const parts = String(token ?? '').trim().split('.');

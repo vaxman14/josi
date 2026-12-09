@@ -8,7 +8,7 @@ computers. It thinks with an AI account you already have, a ChatGPT or Claude
 plan or an API key, and keeps your conversations, your memory and your
 connected accounts on your disk. It is free, and the source is here.
 
-Made by SOCAL RECEPTIONIST LLC.
+Made by CTF Designs, LLC.
 
 ## Get it
 
@@ -118,7 +118,7 @@ Font License and served from the app itself, so it fetches nothing from outside.
 ## Licence
 
 Josi CE is published under the licence in [LICENSE](LICENSE), with the
-notices in [NOTICE](NOTICE). "Josi" is a trademark of SOCAL RECEPTIONIST LLC;
+notices in [NOTICE](NOTICE). "Josi" is a trademark of CTF Designs, LLC;
 see [TRADEMARK.md](TRADEMARK.md). If you fork Josi CE, you may remove its
 branding, and must not present the fork as the official product. Terms, privacy
 and support policies:

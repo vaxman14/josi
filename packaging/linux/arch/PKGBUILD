@@ -1,4 +1,4 @@
-# Maintainer: SOCAL RECEPTIONIST LLC <vaxman14@users.noreply.github.com>
+# Maintainer: CTF Designs, LLC <vaxman14@users.noreply.github.com>
 #
 # Josi server for Arch Linux. scripts/linux/build-arch.py fills in the version
 # and checksum and writes this file beside the staged tree it packages:
